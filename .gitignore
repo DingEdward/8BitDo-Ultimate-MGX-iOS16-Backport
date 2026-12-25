@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.plist
+*.log
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.ssh/
+.env
+.env.*
+.DS_Store
+backups/
